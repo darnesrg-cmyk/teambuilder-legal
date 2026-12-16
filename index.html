@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Team Builder (Unofficial Companion for Lands of Jail)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #eef2f6;
+      --surface: #ffffff;
+      --surface-2: #f6f8fb;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --accent: #b45309;
+      --accent-bg: #fef3c7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f17;
+        --surface: #131a26;
+        --surface-2: #192232;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #293548;
+        --accent: #f59e0b;
+        --accent-bg: rgba(245, 158, 11, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    nav a {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    nav a:hover { border-color: var(--accent); }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; line-height: 1.25; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    h3 { margin-top: 20px; font-size: 1.05rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 4px 0; }
+    .callout {
+      background: var(--accent-bg);
+      border-left: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <nav aria-label="Language switch">
+        <a href="#en">English</a>
+        <a href="#pl">Polski</a>
+      </nav>
+      <h1>Privacy Policy — Team Builder (Unofficial Companion)</h1>
+      <p class="meta">Android package ID: <code>io.github.darnesrg_cmyk.teambuilder</code></p>
+      <p class="meta">Effective date: <strong>2026-12-16</strong></p>
+    </header>
+
+    <section id="en" lang="en">
+      <h2>English</h2>
+      <div class="callout">
+        <strong>Summary:</strong> Team Builder is an offline-first fan-made utility for <em>Lands of Jail</em> players. We do not require an account, do not run analytics or ads, and do not operate a backend server that collects your personal data or screenshots.
+      </div>
+
+      <h3>1. About the App</h3>
+      <p>
+        <strong>Team Builder</strong> (<code>io.github.darnesrg_cmyk.teambuilder</code>) is an independent, unofficial companion tool created by a fan for <em>Lands of Jail</em> players. It is not affiliated with, endorsed by, or connected to the official publisher or developer of <em>Lands of Jail</em>.
+      </p>
+
+      <h3>2. Data We Collect</h3>
+      <p>
+        The developer does <strong>not</strong> collect, store, or sell personal data on external servers. Specifically:
+      </p>
+      <ul>
+        <li><strong>No user accounts or registration.</strong></li>
+        <li><strong>No advertising SDKs, analytics trackers, or crash-reporting telemetry.</strong></li>
+        <li><strong>Offline calculations:</strong> team optimization, counter analysis, and investment calculations run locally on your device.</li>
+      </ul>
+
+      <h3>3. Screenshots &amp; On-Device OCR</h3>
+      <p>
+        When you choose a screenshot from your device to import Stat Bonuses or Hero Equipment stats, the image is decoded and processed <strong>100% locally on your device</strong> using an embedded OCR engine. Selected images are held only in temporary memory during recognition and are never uploaded to any external server.
+      </p>
+
+      <h3>4. Local Storage &amp; Android Auto Backup</h3>
+      <p>
+        Your hero rosters, stat profiles, and app preferences are stored locally in the app's private storage on your device (<code>files/profiles/</code>). If you have Android Backup / device transfer enabled in your Android system settings, Android may include your saved profile files in your own personal Google Drive device backup (controlled via <code>data_extraction_rules.xml</code>). Cache files and transient calculation results are excluded from backup.
+      </p>
+
+      <h3>5. User-Initiated Exports &amp; Diagnostic Reports</h3>
+      <p>
+        The app provides optional buttons to export a profile JSON file or share a diagnostic report (app version, engine hashes, device WebView version, and up to 30 recent local JavaScript error entries) via the standard Android Share Sheet. Nothing is ever sent automatically — sharing occurs only when you explicitly tap Export or Share and select a destination app.
+      </p>
+
+      <h3>6. Optional PRO Unlock (Google Play Billing)</h3>
+      <p>
+        If the app offers an optional one-time PRO upgrade via Google Play Billing, payment processing and purchase history are handled exclusively by Google Play according to <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>. The developer does not receive your payment card or billing details and does not maintain an external customer database.
+      </p>
+
+      <h3>7. Data Deletion</h3>
+      <p>
+        Because all profiles and logs reside locally on your device, you can permanently delete all app data at any time via Android Settings (<em>Apps → Team Builder → Clear storage</em>) or by uninstalling the app.
+      </p>
+
+      <h3>8. Children's Privacy</h3>
+      <p>
+        This utility is intended for players of strategy mobile games and does not knowingly collect personal information from children or any other users.
+      </p>
+
+      <h3>9. Changes &amp; Contact</h3>
+      <p>
+        If future updates introduce optional online features (such as cloud sync), this Privacy Policy will be updated before those features go live. For privacy questions or support, contact the developer at:
+        <strong><a href="mailto:rafal.galuszkiewicz.dev@gmail.com">rafal.galuszkiewicz.dev@gmail.com</a></strong>.
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="pl" lang="pl">
+      <h2>Polski</h2>
+      <div class="callout">
+        <strong>Podsumowanie:</strong> Team Builder to działające offline narzędzie fanowskie dla graczy <em>Lands of Jail</em>. Aplikacja nie wymaga konta, nie zawiera reklam ani analityki i nie wysyła Twoich profili ani zrzutów ekranu na żaden serwer.
+      </div>
+
+      <h3>1. Informacje o aplikacji</h3>
+      <p>
+        <strong>Team Builder</strong> (<code>io.github.darnesrg_cmyk.teambuilder</code>) jest niezależnym, nieoficjalnym narzędziem pomocniczym stworzonym przez fana gry <em>Lands of Jail</em>. Aplikacja nie jest powiązana z wydawcą ani twórcą gry <em>Lands of Jail</em>.
+      </p>
+
+      <h3>2. Jakie dane zbieramy</h3>
+      <p>
+        Twórca aplikacji <strong>nie zbiera, nie przechowuje ani nie sprzedaje</strong> danych osobowych na serwerach zewnętrznych:
+      </p>
+      <ul>
+        <li>Brak kont użytkowników i rejestracji.</li>
+        <li>Brak reklam, SDK śledzących oraz automatycznej telemetrii.</li>
+        <li>Obliczenia składów, kontrowania i inwestycji wykonują się w całości lokalnie na Twoim telefonie.</li>
+      </ul>
+
+      <h3>3. Zrzuty ekranu i lokalny OCR</h3>
+      <p>
+        Gdy wybierzesz zrzut ekranu z galerii w celu odczytu statystyk (Stat Bonus / Hero Equipment), obraz jest przetwarzany <strong>wyłącznie lokalnie na urządzeniu</strong> przez wbudowany silnik OCR. Wybrany plik istnieje tylko w pamięci roboczej na czas odczytu i nigdy nie jest nigdzie wysyłany.
+      </p>
+
+      <h3>4. Pamięć lokalna i kopia zapasowa Androida</h3>
+      <p>
+        Profile bohaterów i ustawienia są zapisywane lokalnie w prywatnym katalogu aplikacji (<code>files/profiles/</code>). Jeśli masz włączoną systemową kopię zapasową Androida, system może kopiować wyłącznie pliki profili na Twoje własne konto Google (zgodnie z <code>data_extraction_rules.xml</code>). Pamięć podręczna oraz tymczasowe wyniki nie są objęte kopią.
+      </p>
+
+      <h3>5. Eksport i raport błędów inicjowany przez użytkownika</h3>
+      <p>
+        Aplikacja umożliwia ręczny eksport profilu (JSON) oraz udostępnienie raportu diagnostycznego z ekranu „O aplikacji” (wersja kompilacji, suma kontrolna silnika, wersja WebView i do 30 ostatnich lokalnych błędów JS) za pomocą systemowego okna udostępniania Androida. Nic nie jest wysyłane automatycznie — dane trafiają tylko tam, gdzie sam je udostępnisz.
+      </p>
+
+      <h3>6. Opcjonalne odblokowanie PRO (Google Play Billing)</h3>
+      <p>
+        Jednorazowy zakup wersji PRO odbywa się wyłącznie przez usługę Google Play Billing zgodnie z <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Polityką Prywatności Google</a>. Twórca aplikacji nie otrzymuje danych karty płatniczej i nie prowadzi zewnętrznej bazy użytkowników.
+      </p>
+
+      <h3>7. Usuwanie danych</h3>
+      <p>
+        Wszystkie dane znajdują się wyłącznie na Twoim urządzeniu. Możesz je trwale usunąć w dowolnej chwili w ustawieniach Androida (<em>Aplikacje → Team Builder → Wyczyść pamięć</em>) lub odinstalowując aplikację.
+      </p>
+
+      <h3>8. Kontakt</h3>
+      <p>
+        W sprawach dotyczących prywatności lub działania aplikacji skontaktuj się z twórcą pod adresem:
+        <strong><a href="mailto:rafal.galuszkiewicz.dev@gmail.com">rafal.galuszkiewicz.dev@gmail.com</a></strong>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
